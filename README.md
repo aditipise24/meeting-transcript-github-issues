@@ -2,7 +2,11 @@
 
 An interview-oriented Python prototype that extracts grounded action items from a meeting transcript with Gemini, validates them using Pydantic, and creates GitHub issues only after explicit human approval.
 
-## Setup
+## Start here: Jupyter Notebook
+
+Open [Meeting_Transcript_GitHub_Issues.ipynb](Meeting_Transcript_GitHub_Issues.ipynb) in Jupyter or [Google Colab](https://colab.research.google.com/github/aditipise24/meeting-transcript-github-issues/blob/main/Meeting_Transcript_GitHub_Issues.ipynb). Run cells in order. The notebook includes native Gemini function calling, LangGraph orchestration, a simulated offline demonstration, six offline tests and baseline evaluation metrics. Live extraction and GitHub writes default to disabled. The standalone CLI below is an alternative and uses Gemini structured output rather than native function calling.
+
+## CLI setup
 Python 3.11+. Clone this repo, create a virtual environment, and install dependencies:
 ```sh
 python -m venv .venv
