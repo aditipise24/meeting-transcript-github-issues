@@ -2,3 +2,5 @@ google-genai>=1,<2
 pydantic>=2,<3
 python-dotenv>=1,<2
 requests>=2,<3
+langgraph>=0.2,<2
+jupyter>=1,<2
